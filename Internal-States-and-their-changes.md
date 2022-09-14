@@ -1,4 +1,4 @@
-```mermaid-js
+```mermaid
 stateDiagram-v2
     DEFAULT --> WAITINGROOM
     WAITINGROOM --> LOADINGSCENARIO : Scenario Button Press
