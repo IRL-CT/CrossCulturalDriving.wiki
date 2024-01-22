@@ -1,5 +1,5 @@
 ```mermaid
-stateDiagram-v2;
+stateDiagram;
     DEFAULT --> WAITINGROOM;
     WAITINGROOM --> LOADINGSCENARIO : Scenario Button Press;
     LOADINGSCENARIO --> LOADINGVISUALS;
@@ -8,7 +8,6 @@ stateDiagram-v2;
     DRIVE --> QUESTIONS : Location Trigger;
     QUESTIONS --> POSTQUESTIONS : All Qs answered..;
     POSTQUESTIONS --> WAITINGROOM;
-    
 LOADINGVISUALS --> WAITINGROOM : LEFT_SHIFT+W;
 READY  --> WAITINGROOM : LEFT_SHIFT+W;
 DRIVE  --> WAITINGROOM : LEFT_SHIFT+W;
